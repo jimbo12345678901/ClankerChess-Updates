@@ -1,8 +1,8 @@
 {
   "product": "Clanker Chess",
-  "latest_version": "3.21.0",
-  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_21_Fighter_Jack_Portrait_Fix_Standalone.zip",
-  "app_file": "ClankerChess_v3_21_Fighter_Jack_Portrait_Fix.hta",
-  "sha256": "70fc7e3635964834a4c8844daac3139351142ca7a79eb2de066297d1fdc5ca5a",
-  "release_notes": "Adds portraits for The Fighter and Jack Randles to the opponent selection and boss arenas, while preserving Jack's two-form boss battle and five-ability loadout."
+  "latest_version": "3.22.0",
+  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_22_Jack_Portrait_Correction_Standalone.zip",
+  "app_file": "ClankerChess_v3_22_Jack_Portrait_Correction.hta",
+  "sha256": "ab31bfc1404cd8ae8e053e2ffdbeb83d666fb6b0d15dfe9e5d48157f2a7fb80b",
+  "release_notes": "Corrects character portrait assignments: Jack Randles uses his newly supplied headset photo, Rhyce McCarthy retains his original portrait, and The Fighter retains his Charlie Kirk pixel-art portrait. Existing boss battles and abilities are preserved."
 }
