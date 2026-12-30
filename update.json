@@ -1,8 +1,8 @@
 {
   "product": "Clanker Chess",
-  "latest_version": "3.17.0",
-  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_17_3DBoard_Standalone.zip",
-  "app_file": "ClankerChess_v3_17_3DBoard.hta",
-  "sha256": "631122b4fea6c167adc408c6af722d4cdbde9106e6c7eccaf02c460c7884c232",
-  "release_notes": "3D chessboard with perspective, animated piece pickup and landing, and soft piece shadows."
+  "latest_version": "3.18.0",
+  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_18_10_Boss_Battles_Standalone.zip",
+  "app_file": "ClankerChess_v3_18_10_Boss_Battles.hta",
+  "sha256": "707a05d249a4898e561d4af4bc01c06310fa759e20c0afd5618530ae8d7bddd3",
+  "release_notes": "Adds 10 new boss battles, each with unique abilities, arenas and attacks, ELO-scaled difficulty, and an enraged second phase."
 }
