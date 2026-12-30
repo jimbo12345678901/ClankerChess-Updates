@@ -1,8 +1,8 @@
 {
   "product": "Clanker Chess",
-  "latest_version": "3.18.0",
-  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_18_10_Boss_Battles_Standalone.zip",
-  "app_file": "ClankerChess_v3_18_10_Boss_Battles.hta",
-  "sha256": "707a05d249a4898e561d4af4bc01c06310fa759e20c0afd5618530ae8d7bddd3",
-  "release_notes": "Adds 10 new boss battles, each with unique abilities, arenas and attacks, ELO-scaled difficulty, and an enraged second phase."
+  "latest_version": "3.19.0",
+  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_19_100_Phase_Royce_Standalone.zip",
+  "app_file": "ClankerChess_v3_19_100_Phase_Royce.hta",
+  "sha256": "9f33623d9e5b95cdef81804bcc60792e5c2313a4da1f16a09550aecc448e99af",
+  "release_notes": "Introduces Alex Royce's 100-phase boss gauntlet, with ten rotating attack styles, escalating difficulty, milestone fights every ten phases, and an enraged final half."
 }
