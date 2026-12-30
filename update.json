@@ -1,8 +1,8 @@
 {
   "product": "Clanker Chess",
-  "latest_version": "3.16.0",
-  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_16_RemoteUpdater_Standalone.zip",
-  "app_file": "ClankerChess_v3_16_RemoteUpdater.hta",
-  "sha256": "2ed8e323a8745a6ac9c2a71f659eeea240c468504a57bf516422a081d4503eab",
-  "release_notes": "Initial remote-update channel setup."
+  "latest_version": "3.17.0",
+  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_17_3DBoard_Standalone.zip",
+  "app_file": "ClankerChess_v3_17_3DBoard.hta",
+  "sha256": "631122b4fea6c167adc408c6af722d4cdbde9106e6c7eccaf02c460c7884c232",
+  "release_notes": "3D chessboard with perspective, animated piece pickup and landing, and soft piece shadows."
 }
