@@ -1,8 +1,8 @@
 {
   "product": "Clanker Chess",
-  "latest_version": "3.19.0",
-  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_19_100_Phase_Royce_Standalone.zip",
-  "app_file": "ClankerChess_v3_19_100_Phase_Royce.hta",
-  "sha256": "9f33623d9e5b95cdef81804bcc60792e5c2313a4da1f16a09550aecc448e99af",
-  "release_notes": "Introduces Alex Royce's 100-phase boss gauntlet, with ten rotating attack styles, escalating difficulty, milestone fights every ten phases, and an enraged final half."
+  "latest_version": "3.21.0",
+  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_21_Fighter_Jack_Portrait_Fix_Standalone.zip",
+  "app_file": "ClankerChess_v3_21_Fighter_Jack_Portrait_Fix.hta",
+  "sha256": "70fc7e3635964834a4c8844daac3139351142ca7a79eb2de066297d1fdc5ca5a",
+  "release_notes": "Adds portraits for The Fighter and Jack Randles to the opponent selection and boss arenas, while preserving Jack's two-form boss battle and five-ability loadout."
 }
