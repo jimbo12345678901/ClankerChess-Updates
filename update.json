@@ -1,8 +1,8 @@
 {
   "product": "Clanker Chess",
-  "latest_version": "3.22.0",
-  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v3_22_Jack_Portrait_Correction_Standalone.zip",
-  "app_file": "ClankerChess_v3_22_Jack_Portrait_Correction.hta",
-  "sha256": "ab31bfc1404cd8ae8e053e2ffdbeb83d666fb6b0d15dfe9e5d48157f2a7fb80b",
-  "release_notes": "Corrects character portrait assignments: Jack Randles uses his newly supplied headset photo, Rhyce McCarthy retains his original portrait, and The Fighter retains his Charlie Kirk pixel-art portrait. Existing boss battles and abilities are preserved."
+  "latest_version": "4.1.0",
+  "download_url": "https://github.com/jimbo12345678901/ClankerChess-Updates/releases/download/chess/ClankerChess_v4_1_Massive_Expansion_Standalone.zip",
+  "app_file": "ClankerChess_v4_1_Massive_Expansion.hta",
+  "sha256": "90aff966d5aeb3bb6e9891467be52b6416bbd1832608ca1bbff665b976772b2a",
+  "release_notes": "Major expansion adds Career Mode, achievements, Boss Rush, upgraded character roster, Ability Workshop, match replays, cinematic events, Boss Training, local leaderboards, three secret bosses, and a custom boss creator. Existing opponents, portraits, chessboard, boss battles, and Jack Randles' five-ability two-form encounter are retained."
 }
